@@ -1,4 +1,4 @@
-# RaceDay API (PROG6212 POE Part 2)
+# RaceDay API (PROG6212 POE Part 3)
 
 ASP.NET Core 8 Web API with Entity Framework Core (code-first, SQL Server), session-based authentication and role-based access.
 Part 2 lives on the part2-api branch, in the RaceDay folder.
